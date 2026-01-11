@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first Project</title>
+</head>
+<body>
+    <h1>Students Feedback Survey of NEDUET Entry Test</h1>
+    <form action="/action.php">
+        <input type="text" placeholder="Username" disabled>
+        <input type="text" placeholder="Enter">
+        <br>
+        <br>
+        <input type="password" placeholder="Password" disabled>
+        <input type="password" placeholder="Enter">
+        <br><br>
+        <h5>Select one</h5>
+        <label for="101">
+            <input type="radio" value="fresher" name="Category" id="101">Fresher
+        </label>
+        <br><br>
+        <label for="102">
+            <input type="radio" value="repeater" name="Category" id="102">Repeater
+        </label>
+        <h5>Choose the subjects with most challenging/advance MCQs</h5>
+    <label for="Physic">
+        <input type="checkbox" value="Physic" name="subject" id="101">Physic
+    </label>
+    <label for="Math">
+        <input type="checkbox" value="Math" name="subject" id="102">Math
+    </label>
+    <br><br>
+    <label for="English">
+        <input type="checkbox" value="English" name="subject" id="103">English
+    </label>
+    <label for="Chemistry">
+        <input type="checkbox" value="Chemistry" name="subject" id="104">Chemistry
+    </label>
+    <br><br>
+    <input type="text" placeholder="Province" disabled>
+    <Select name="Province">
+        <option value="Select"hidden>Select</option>
+        <option value="Sindh">Sindh</option>
+        <option value="Punjab">Punjab</option>
+        <option value="Khyber Paktunkhwa">Khyber Paktunkhwa</option>
+        <option value="Balochistan">Balochistan</option>
+    </Select>
+    <br><br>
+    <textarea name="feedback" id="101" placeholder="please feedback about test" rows=5>Feedback</textarea>
+    <br><br>
+    <input type="Submit" value="submit"
+    </form>
+</body>
+</html>
